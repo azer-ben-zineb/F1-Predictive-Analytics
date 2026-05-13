@@ -59,9 +59,25 @@ The model is trained using Binary Cross Entropy Loss (`BCELoss`) and the Adam op
 ## Outputs
 
 Running the pipeline generates the following key artifacts:
-* `victoires_pilotes.png`: Bar chart of the top 10 winning drivers.
-* `distribution_points.png`: Histogram of points awarded.
-* `grille_vs_arrivee.png`: Scatter plot correlating starting grid position with finishing position.
-* `courbe_perte.png`: Training vs. Validation loss curve over the epochs.
-* `regression_predictions.png`: Polynomial regression visualizing the predicted probabilities against actual outcomes.
+
+### Victoires des Pilotes (Top 10)
+![Victoires des Pilotes](victoires_pilotes.png)
+*Bar chart of the top 10 winning drivers.*
+
+### Distribution des Points
+![Distribution des Points](distribution_points.png)
+*Histogram of points awarded.*
+
+### Grille vs Arrivée
+![Grille vs Arrivée](grille_vs_arrivee.png)
+*Scatter plot correlating starting grid position with finishing position.*
+
+### Courbe de Perte (Training vs Validation)
+![Courbe de Perte](courbe_perte.png)
+*Training vs. Validation loss curve over the epochs.*
+
+### Regression Predictions
+![Regression Predictions](regression_predictions.png)
+*Polynomial regression visualizing the predicted probabilities against actual outcomes.*
+
 * `f1_analyse_resultats.xlsx`: A multi-sheet Excel file aggregating the cleaned dataset, engineered features, descriptive statistics, and embedded performance graphs.
